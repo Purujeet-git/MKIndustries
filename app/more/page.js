@@ -6,7 +6,9 @@ const page = () => {
   return (
     <div>
         <NavbarDemo/>
+        <div className='bg-slate-800 p-10'>
         <FocusCardsDemo3/>
+        </div>
     </div>
   )
 }

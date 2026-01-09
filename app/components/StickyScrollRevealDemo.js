@@ -18,7 +18,7 @@ const content = [
   {
     title: "Owning our personal tool room allows us to:",
     description:
-      `Develop and modify tools quickly ${<br/>} Maintain strict quality standards Support customized and bulk orders Reduce lead time and dependency on third parties`,
+      `Develop and modify tools quickly Maintain strict quality standards Support customized and bulk orders Reduce lead time and dependency on third parties`,
     content: (
       <div className="flex h-full w-full  text-white">
         <img src="/cr1.jpg" className="" />

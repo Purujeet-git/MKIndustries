@@ -1,36 +1,36 @@
 export const Product = [
-    {
-    id: "p-1",
+  //   {
+  //   id: "p-1",
 
-    title: "Volvo Wiper Linkage",
+  //   title: "Volvo Wiper Linkage",
 
-    slug: "Product1",
+  //   slug: "Product1",
 
-    category: "Automobile Spare Parts",
-    images:[
-        "/whatsapp1/18.jpeg",
-        "/whatsapp1/17.jpeg",
-        "/whatsapp1/20.jpeg",
-        "/whatsapp1/16.jpeg",
-        "/whatsapp1/10.jpeg",
+  //   category: "Automobile Spare Parts",
+  //   images:[
+  //       "/images1/153.jpg",
+  //       "/images1/154.jpg",
+  //       "/images1/155.jpg",
+  //       "/images1/158.jpg",
+  //       "/images1/161.jpg",
 
-    ],
-    src: 
-      "/whatsapp1/3.jpeg",
+  //   ],
+  //   src: 
+  //     "/images1/3.jpg",
     
 
-    description:
-      "Black Powder Coated.",
+  //   description:
+  //     "Black Powder Coated.",
 
-    sizes: [''],
+  //   sizes: [''],
 
-    pricing: {
-      currency: "INR",
-      price: "Call for Price",
-      minOrderQty: 10000,
-    },
+  //   pricing: {
+  //     currency: "INR",
+  //     price: "Call for Price",
+  //     minOrderQty: 10000,
+  //   },
 
-  },
+  // },
   {
     id: "p-2",
 
@@ -70,12 +70,12 @@ export const Product = [
 
     category: "Automobile Spare Parts",
     images:[
-        "/whatsapp1/21.jpeg",
-        "/whatsapp1/22.jpeg",
+        "/images1/150.jpg",
+        "/images1/149.jpg",
 
     ],
     src: 
-      "/whatsapp1/19.jpeg",
+      "/images1/152.jpg",
     
 
     description:
@@ -99,12 +99,12 @@ export const Product = [
 
     category: "Automobile Spare Parts",
     images:[
-        "/whatsapp1/23.jpeg",
-        "/whatsapp1/26.jpeg",
+        "/images1/147.jpg",
+        "/images1/148.jpg",
 
     ],
     src: 
-      "/whatsapp1/25.jpeg",
+      "/images1/146.jpg",
     
 
     description:
@@ -128,13 +128,13 @@ export const Product = [
 
     category: "Automobile Spare Parts",
     images:[
-        "/whatsapp1/32.jpeg",
-        "/whatsapp1/29.jpeg",
-        "/whatsapp1/30.jpeg",
+        "/images1/143.jpg",
+        "/images1/142.jpg",
+        "/images1/141.jpg",
 
     ],
     src: 
-      "/whatsapp1/27.jpeg",
+      "/images1/144.jpg",
     
 
     description:
@@ -158,12 +158,12 @@ export const Product = [
 
     category: "Automobile Spare Parts",
     images:[
-        "/whatsapp1/43.jpeg",
-        "/whatsapp1/34.jpeg",
+        "/images1/132.jpg",
+        "/images1/137.jpg",
 
     ],
     src: 
-      "/whatsapp1/37.jpeg",
+      "/images1/134.jpg",
     
 
     description:
@@ -187,12 +187,11 @@ export const Product = [
 
     category: "Additional Hardware",
     images:[
-        "/whatsapp1/44.jpeg",
-        
-      "/whatsapp1/41.jpeg",
+        "/images1/129.jpg",
+        "/images1/128.jpg",
     ],
     src: 
-      "/whatsapp1/42.jpeg",
+      "/images1/130.jpg",
     
 
     description:
@@ -216,12 +215,12 @@ export const Product = [
 
     category: "Additional Hardware",
     images:[
-        "/whatsapp1/49.jpeg",
-        "/whatsapp1/54.jpeg",
+        "/images1/123.jpg",
+        "/images1/121.jpg",
 
     ],
     src: 
-      "/whatsapp1/48.jpeg",
+      "/images1/122.jpg",
     
 
     description:
@@ -245,12 +244,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp1/52.jpeg",
-        "/whatsapp1/53.jpeg",
+        "/images1/116.jpg",
+        "/images1/118.jpg",
 
     ],
     src: 
-      "/whatsapp1/51.jpeg",
+      "/images1/119.jpg",
     
 
     description:
@@ -274,12 +273,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp1/56.jpeg",
-        "/whatsapp1/57.jpeg",
+        "/images1/115.jpg",
+        "/images1/114.jpg",
 
     ],
     src: 
-      "/whatsapp1/62.jpeg",
+      "/images1/113.jpg",
     
 
     description:
@@ -303,12 +302,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp1/60.jpeg",
-        "/whatsapp1/61.jpeg",
+        "/images1/110.jpg",
+        "/images1/112.jpg",
 
     ],
     src: 
-      "/whatsapp1/59.jpeg",
+      "/images1/111.jpg",
     
 
     description:
@@ -332,13 +331,13 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp1/65.jpeg",
-        "/whatsapp1/67.jpeg",
-        "/whatsapp1/70.jpeg",
+        "/images1/108.jpg",
+        "/images1/105.jpg",
+        "/images1/104.jpg",
 
     ],
     src: 
-      "/whatsapp1/66.jpeg",
+      "/images1/109.jpg",
     
 
     description:
@@ -362,12 +361,12 @@ export const Product = [
 
     category: "Additional Hardware",
     images:[
-        "/whatsapp1/75.jpeg",
-        "/whatsapp1/78.jpeg",
+        "/images1/96.jpg",
+        "/images1/97.jpg",
 
     ],
     src: 
-      "/whatsapp1/76.jpeg",
+      "/images1/95.jpg",
     
 
     description:
@@ -391,12 +390,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp1/93.jpeg",
-        "/whatsapp1/91.jpeg",
+        "/images1/77.jpg",
+        "/images1/80.jpg",
 
     ],
     src: 
-      "/whatsapp1/94.jpeg",
+      "/images1/79.jpg",
     
 
     description:
@@ -420,12 +419,12 @@ export const Product = [
 
     category: "Additional Hardware",
     images:[
-        "/whatsapp1/87.jpeg",
-        "/whatsapp1/88.jpeg",
+        "/images1/84.jpg",
+        "/images1/83.jpg",
 
     ],
     src: 
-      "/whatsapp1/92.jpeg",
+      "/images1/82.jpg",
     
 
     description:
@@ -449,12 +448,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp2/5.jpeg",
-        "/whatsapp2/3.jpeg",
+        "/images1/67.jpg",
+        "/images1/68.jpg",
 
     ],
     src: 
-      "/whatsapp2/11.jpeg",
+      "/images1/66.jpg",
     
 
     description:
@@ -478,11 +477,12 @@ export const Product = [
 
     category: "Automobile Spare Parts",
     images:[
-        "/whatsapp2/18.jpeg",
+        "/images1/54.jpg",
+        "/images1/56.jpg"
 
     ],
     src: 
-      "/whatsapp2/17.jpeg",
+      "/images1/55.jpg",
     
 
     description:
@@ -506,13 +506,12 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp2/5.jpeg",
-        "/whatsapp2/14.jpeg",
-        "/whatsapp2/13.jpeg",
+        "/images1/58.jpg",
+        "/images1/59.jpg",
 
     ],
     src: 
-      "/whatsapp2/9.jpeg",
+      "/images1/60.jpg",
     
 
     description:
@@ -536,11 +535,11 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp2/26.jpeg",
+        "/images1/50.jpg",
 
     ],
     src: 
-      "/whatsapp2/22.jpeg",
+      "/images1/51.jpg",
     
 
     description:
@@ -565,14 +564,14 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp2/32.jpeg",
-        "/whatsapp2/34.jpeg",
-        "/whatsapp2/25.jpeg",
+        "/images1/39.jpg",
+        "/images1/43.jpg",
+        "/images1/47.jpg",
 
 
     ],
     src: 
-      "/whatsapp2/31.jpeg",
+      "/images1/39.jpg",
     
 
     description:
@@ -598,15 +597,15 @@ export const Product = [
 
     category: "Furniture Hardware",
     images:[
-        "/whatsapp2/39.jpeg",
-        "/whatsapp2/38.jpeg",
-        "/whatsapp2/39.jpeg",
-        "/whatsapp2/35.jpeg",
+        "/images1/33.jpg",
+        "/images1/34.jpg",
+        "/images1/35.jpg",
+        "/images1/36.jpg",
 
 
     ],
     src: 
-      "/whatsapp2/36.jpeg",
+      "/images1/32.jpg",
     
 
     description:

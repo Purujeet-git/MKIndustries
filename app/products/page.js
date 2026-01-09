@@ -8,7 +8,7 @@ const page = () => {
   return (
     <div>
         <NavbarDemo/>
-        <div className='p-10 w-full'>
+        <div className='p-10 w-full bg-slate-800'>
           <FocusCardsDemo/>
         </div>
     </div>

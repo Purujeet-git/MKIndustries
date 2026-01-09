@@ -4,9 +4,11 @@ import FocusCardsDemo2 from '../components/FocusCardsDemo2'
 
 const page = () => {
   return (
-    <div>
+    <div className=''>
       <NavbarDemo/>
+      <div className='bg-slate-800 p-10'>
       <FocusCardsDemo2/>
+      </div>
       </div>
   )
 }
